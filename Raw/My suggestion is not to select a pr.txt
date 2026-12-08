@@ -1,0 +1,13 @@
+My suggestion is not to select a project just because it sounds advanced. It should have:
+- A real-world problem.
+- A publicly available dataset.
+- At least 2–3 ML algorithms to compare.
+- Proper model evaluation.
+- A working application or dashboard.
+- Scope to demonstrate Big Data technologies.
+
+
+3. Cybersecurity and Anomaly Detection
+#	Project title	ML / Big Data techniques	Dataset
+11	Distributed Network Intrusion Detection System	Spark MLlib, XGBoost, Random Forest	CIC-IDS2017
+------------------------------------------------------------------------------
